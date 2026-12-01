@@ -1,0 +1,12 @@
+md5: 9c648935c6e5f48b517e7a30d0b9a89f
+frozen: true
+deps:
+- checksum: '"9e55be16cad6bdd2ce32d2f1aebcd416"'
+  size: 43929
+  hash: md5
+  path: https://www.kaggle.com/api/v1/datasets/download/ihelon/coffee-sales
+outs:
+- md5: 9e55be16cad6bdd2ce32d2f1aebcd416
+  size: 43929
+  hash: md5
+  path: coffee-sales.zip
